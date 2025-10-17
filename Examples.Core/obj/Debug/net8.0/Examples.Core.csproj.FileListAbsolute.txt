@@ -1,0 +1,12 @@
+D:\AI-Agents\aspose-zip-net-examples\Examples.Core\obj\Debug\net8.0\Examples.Core.csproj.AssemblyReference.cache
+D:\AI-Agents\aspose-zip-net-examples\Examples.Core\obj\Debug\net8.0\Examples.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\AI-Agents\aspose-zip-net-examples\Examples.Core\obj\Debug\net8.0\Examples.Core.AssemblyInfoInputs.cache
+D:\AI-Agents\aspose-zip-net-examples\Examples.Core\obj\Debug\net8.0\Examples.Core.AssemblyInfo.cs
+D:\AI-Agents\aspose-zip-net-examples\Examples.Core\obj\Debug\net8.0\Examples.Core.csproj.CoreCompileInputs.cache
+D:\AI-Agents\aspose-zip-net-examples\Examples.Core\bin\Debug\net8.0\Examples.Core.deps.json
+D:\AI-Agents\aspose-zip-net-examples\Examples.Core\bin\Debug\net8.0\Examples.Core.dll
+D:\AI-Agents\aspose-zip-net-examples\Examples.Core\bin\Debug\net8.0\Examples.Core.pdb
+D:\AI-Agents\aspose-zip-net-examples\Examples.Core\obj\Debug\net8.0\Examples.Core.dll
+D:\AI-Agents\aspose-zip-net-examples\Examples.Core\obj\Debug\net8.0\refint\Examples.Core.dll
+D:\AI-Agents\aspose-zip-net-examples\Examples.Core\obj\Debug\net8.0\Examples.Core.pdb
+D:\AI-Agents\aspose-zip-net-examples\Examples.Core\obj\Debug\net8.0\ref\Examples.Core.dll
